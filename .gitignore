@@ -1,0 +1,4 @@
+data/*
+!data/README.md
+.Rhistory
+.DS_Store
