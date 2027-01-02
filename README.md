@@ -6,6 +6,8 @@ An analysis of 8,399 prescription sales lines (March 2012 to February 2016) cove
 
 > Developed from a team project by Ihor Symoni, Mencha Tembong and Navid Armanfar in the Business Analysis program at George Brown College. The [team version](https://public.tableau.com/views/assignmentfinalpowerBI/ApotexSalesStory-Group1) was built in Tableau; this repository is a separate SQL and R version. The data is a teaching case and does not describe Apotex's real results.
 
+**My role in the team project:** prepared and joined the data, built Tableau charts and dashboards, analysed the results, and worked on the findings and recommendations.
+
 ## Main findings
 
 | Question | Finding |
